@@ -1,0 +1,111 @@
+#about {
+  width: 100%;
+  height: 100vh;
+  display: flex;
+  overflow: hidden;
+}
+
+.left-about {
+  width: 50%;
+  height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 40px;
+}
+
+.circle-line {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-direction: column;
+}
+
+.circle {
+  width: 70px;
+  height: 70px;
+  border-radius: 50px;
+  background-color: #7ad7ea;
+  box-shadow: 2px 2px 20px #7ad7ea;
+}
+
+.line {
+  width: 3px;
+  height: 150px;
+  background-color: aliceblue;
+}
+
+.about-detail {
+  display: flex;
+  gap: 20px;
+  flex-direction: column;
+}
+
+.about-detail ul {
+  list-style: none;
+}
+
+.about-detail h1 {
+  font-size: 32px;
+  font-weight: bold;
+  background: linear-gradient(to right, rgb(198, 42, 96), white);
+  background-clip: text;
+  color: transparent;
+}
+
+.about-detail li {
+  color: white;
+  font-size: 18px;
+}
+
+.about-detail span {
+  color: #7ad7ea;
+}
+
+.right-about {
+  width: 50%;
+  height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-direction: column;
+  gap: 20px;
+}
+
+/* ✅ Fix for screens <= 900px */
+@media (max-width: 900px) {
+  #about {
+    flex-direction: column;
+    align-items: center;
+    justify-content: flex-start;
+    gap: 20px;
+    height: auto; /* Let content decide height */
+    padding: 20px 0;
+  }
+
+  .left-about,
+  .right-about {
+    width: 90%; /* Full width with padding */
+    height: auto; /* Remove fixed height */
+  }
+}
+
+/* ✅ Additional tweak for screens <= 700px */
+@media (max-width: 700px) {
+  .about-detail h1 {
+    font-size: 24px;
+  }
+
+  .about-detail li {
+    font-size: 16px;
+  }
+
+  .circle {
+    width: 50px;
+    height: 50px;
+  }
+
+  .line {
+    height: 100px;
+  }
+}
